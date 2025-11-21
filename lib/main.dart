@@ -8,7 +8,7 @@ import 'package:flutter_app_car/src/resources/login_page.dart';
 import 'firebase_options.dart';
 
 void main() async {
-  WidgetsFlutterBinding.ensureInitialized();
+  WidgetsFlutterBinding.ensureInitialized();//gygyugit
   await Firebase.initializeApp(
     options: DefaultFirebaseOptions.currentPlatform,
   );
