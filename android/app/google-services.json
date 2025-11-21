@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "813152204499",
+    "project_id": "food-delivery-64f49",
+    "storage_bucket": "food-delivery-64f49.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:813152204499:android:5d7cbdef45153ef37c0626",
+        "android_client_info": {
+          "package_name": "com.example.flutter_app_car.flutter_app_car"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbMIYElTA0VnCsCiKyu1zMETaEGl-HtZY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:813152204499:android:0c6b8f8f8e5d46bf7c0626",
+        "android_client_info": {
+          "package_name": "com.example.food_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbMIYElTA0VnCsCiKyu1zMETaEGl-HtZY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
